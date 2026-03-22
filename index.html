@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rachit Agrawal | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #0f172a;
+            --accent: #2563eb;
+            --bg-gray: #f8fafc;
+            --text-dark: #111827;
+            --text-light: #64748b;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background: var(--bg-gray);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: white;
+            padding: 15px 20px;
+            border-bottom: 1px solid #e5e7eb;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 0.9rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: var(--primary-blue);
+        }
+
+        .subtitle {
+            color: var(--text-light);
+            margin-top: 10px;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        .contact-info a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            color: var(--primary-blue);
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-category h3 {
+            color: var(--accent);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+
+            .nav-links {
+                display: none;
+            }
+
+            .contact-info a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <h3>Rachit</h3>
+        <div class="nav-links">
+            <a href="#summary">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>Rachit Agrawal</h1>
+        <p class="subtitle">BBA DBE Student at IIM Bangalore | CFA Level 1 Candidate</p>
+        <div class="contact-info">
+            📍 Nagpur | 📞 9423699577 |
+            <a href="mailto:rachit.agrawal25@iimb.ac.in">Email</a> |
+            <a href="#">LinkedIn</a>
+        </div>
+    </header>
+
+    <!-- Summary -->
+    <section id="summary">
+        <h2>Professional Summary</h2>
+        <div class="card">
+            <p>
+                Finance-focused BBA student at IIM Bangalore and CFA Level 1 Candidate with strong interest in investment strategy and digital business. Ranked 59th globally in the BSc Finance Olympiad. Skilled in combining analytical thinking with strategic decision-making developed through competitive chess.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="card">
+            <strong>IIM Bangalore</strong> | 2025 – Present
+            <p>BBA DBE (Digital Business & Entrepreneurship)</p>
+        </div>
+
+        <div class="card">
+            <strong>CFA Institute</strong>
+            <p>CFA Level 1 Candidate</p>
+        </div>
+
+        <div class="card">
+            <strong>Centre Point School & Junior College</strong>
+            <p>Completed Secondary & Senior Secondary Education</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Core Competencies</h2>
+
+        <div class="skills-grid">
+            <div class="card skill-category">
+                <h3>Finance & Analytics</h3>
+                <ul>
+                    <li>Investment Analysis</li>
+                    <li>Financial Modeling</li>
+                    <li>Quantitative Reasoning</li>
+                </ul>
+            </div>
+
+            <div class="card skill-category">
+                <h3>Business Strategy</h3>
+                <ul>
+                    <li>Market Analysis</li>
+                    <li>Digital Strategy</li>
+                    <li>Entrepreneurial Thinking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <strong>Equity Research Report</strong>
+            <p>Analyzed financial statements and built a basic valuation model for a listed company.</p>
+        </div>
+
+        <div class="card">
+            <strong>Market Analysis Case Study</strong>
+            <p>Studied industry trends using SWOT and competitive frameworks.</p>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements">
+        <h2>Achievements</h2>
+
+        <div class="card">
+            <ul>
+                <li><strong>International Rank 59</strong> – BSc Finance Olympiad</li>
+                <li><strong>Chess Player</strong> – Won multiple regional tournaments</li>
+                <li><strong>Strategy Skills</strong> – Active chess society participant</li>
+            </ul>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
